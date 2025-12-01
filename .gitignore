@@ -1,0 +1,15 @@
+# .gitignore file ထဲမှာ ထည့်ရန်
+# Dependencies
+/node_modules
+
+# Log files
+npm-debug.log*
+
+# Environment variables (ဒါက အရေးကြီးဆုံး၊ Database Password တွေ ပါနေလို့ပါ)
+.env
+
+# Testing
+/coverage
+
+# Build files
+/dist
